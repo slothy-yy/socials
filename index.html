@@ -63,9 +63,13 @@
       width: 96px;
       height: 96px;
       border-radius: 50%;
-      object-fit: cover;
-      margin-bottom: 1rem;
+      margin: 0 auto 1rem;
       border: 2px solid var(--border);
+      background: #27272a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.75rem;
     }
 
     h1 {
@@ -155,25 +159,24 @@
 </head>
 <body>
   <main class="card">
-    <!-- Replace with your own avatar image file or URL -->
-    <img class="avatar" src="avatar.jpg" alt="SlothyGamerPlayz" />
+    <div class="avatar" aria-hidden="true">🦥</div>
 
     <h1>SlothyGamerPlayz</h1>
     <p class="bio">Gaming videos, Shorts, and Roblox clips.</p>
 
     <div class="links">
-      <a class="link-btn yt" href="https://www.youtube.com/@slothygamerplayz" target="_blank" rel="noopener">YouTube — @SlothyGamerPlayz</a>
+      <a class="link-btn yt" href="https://youtube.com" target="_blank" rel="noopener">YouTube — @SlothyGamerPlayz</a>
       <a class="link-btn" href="https://youtube.com" target="_blank" rel="noopener">Watch All Shorts</a>
-      <a class="link-btn" href="https://roblox.com" target="_blank" rel="noopener">Roblox Profile</a>
+      <a class="link-btn" href="https://roblox.com" target="_blank" rel="noopener">Roblox</a>
     </div>
 
     <section class="shorts-section">
       <h2 class="shorts-title">Latest Uploads & Shorts</h2>
       <div class="shorts-embed">
-        <!-- Automatically plays your latest uploads in a Shorts-style vertical frame -->
         <iframe
           src="https://youtube-nocookie.com"
           title="SlothyGamerPlayz Latest Videos"
+          referrerpolicy="strict-origin-when-cross-origin"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowfullscreen>
         </iframe>
